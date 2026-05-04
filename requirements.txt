@@ -1,0 +1,18 @@
+# --- API & Servidor ---
+fastapi
+uvicorn
+python-multipart
+
+# --- Machine Learning (Tu módulo actual) ---
+pandas
+numpy
+scikit-learn
+joblib
+
+# --- OCR & Imágenes (Lo nuevo) ---
+pytesseract             # Conector con Tesseract
+pdf2image               # Convierte PDF a imágenes
+opencv-python-headless  # Mejora la imagen (quita ruido/sombras)
+Pillow                  # Manejo básico de imágenes
+thefuzz                 # Comparación de textos (Juan Perez vs Juan P.)
+python-Levenshtein      # Acelerador para thefuzz
